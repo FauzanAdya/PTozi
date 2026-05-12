@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT TukangOzi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-brand">PT TukangOzi</div>
+    <button class="nav-toggle" id="navToggle">&#9776;</button>
+    <ul id="navMenu">
+      <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+      <li><a href="#" onclick="showPage('about')">Tentang</a></li>
+      <li><a href="#" onclick="showPage('services')">Layanan</a></li>
+      <li><a href="#" onclick="showPage('contact')">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <div id="page-home" class="page active">
+
+    <div class="hero">
+      <h1>Jasa Renovasi &amp; Bangunan Terpercaya</h1>
+      <p>Kami melayani renovasi rumah, instalasi listrik, dan konstruksi bangunan di Surakarta dan sekitarnya. Sudah berpengalaman sejak 2014.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-main" onclick="showPage('contact')">Hubungi Kami</a>
+        <a href="#" class="btn-sec" onclick="showPage('services')">Lihat Layanan</a>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat">
+        <strong>500+</strong>
+        <span>Proyek Selesai</span>
+      </div>
+      <div class="stat">
+        <strong>10 Tahun</strong>
+        <span>Pengalaman</span>
+      </div>
+      <div class="stat">
+        <strong>200+</strong>
+        <span>Klien Puas</span>
+      </div>
+      <div class="stat">
+        <strong>50+</strong>
+        <span>Tenaga Ahli</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Layanan Kami</h2>
+      <div class="card-row">
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <h3>Renovasi Bangunan</h3>
+          <p>Renovasi rumah, kantor, dan ruko. Pengecatan, plesteran, keramik, dan pekerjaan finishing lainnya.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Instalasi Listrik</h3>
+          <p>Pemasangan dan perbaikan instalasi listrik oleh teknisi bersertifikat dengan standar keamanan.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏗️</div>
+          <h3>Konstruksi</h3>
+          <p>Pembangunan rumah dan gedung dari pondasi hingga finishing dengan material berkualitas.</p>
+        </div>
+      </div>
+      <div class="text-center">
+        <a href="#" class="btn-sec" onclick="showPage('services')">Lihat Semua Layanan</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ABOUT -->
+  <div id="page-about" class="page">
+
+    <div class="section page-header">
+      <h1>Tentang PT TukangOzi</h1>
+      <p>Mengenal kami lebih dekat.</p>
+    </div>
+
+    <div class="section">
+      <div class="two-col">
+        <div>
+          <h2>Siapa Kami</h2>
+          <p>PT TukangOzi adalah perusahaan jasa bangunan yang berdiri sejak 2014 di Surakarta, Jawa Tengah. Kami didirikan oleh Ozi Pratama bersama rekan-rekan yang sudah lama berkecimpung di dunia konstruksi.</p>
+          <p>Selama lebih dari 10 tahun kami telah menangani berbagai proyek, mulai dari renovasi rumah sederhana hingga pembangunan gedung komersial. Tim kami terdiri dari tenaga ahli berpengalaman yang bekerja dengan jujur dan penuh tanggung jawab.</p>
+        </div>
+        <div>
+          <h2>Visi &amp; Misi</h2>
+          <div class="vm-box">
+            <h4>Visi</h4>
+            <p>Menjadi perusahaan jasa bangunan paling terpercaya di Jawa Tengah.</p>
+          </div>
+          <div class="vm-box">
+            <h4>Misi</h4>
+            <p>Memberikan hasil kerja berkualitas dengan harga jujur dan pelayanan yang baik kepada setiap klien.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section section-gray">
+      <h2>Tim Kami</h2>
+      <div class="team-row">
+        <div class="team-member">
+          <div class="avatar">OP</div>
+          <h3>Ozi Pratama</h3>
+          <p class="jabatan">Direktur Utama</p>
+          <p>Pengalaman 15 tahun di bidang konstruksi dan manajemen proyek.</p>
+        </div>
+        <div class="team-member">
+          <div class="avatar">RS</div>
+          <h3>Rudi Santoso</h3>
+          <p class="jabatan">Kepala Teknik</p>
+          <p>Insinyur sipil yang menangani pengawasan teknis seluruh proyek.</p>
+        </div>
+        <div class="team-member">
+          <div class="avatar">DW</div>
+          <h3>Dewi Wulandari</h3>
+          <p class="jabatan">Manajer Operasional</p>
+          <p>Memastikan setiap proyek berjalan sesuai jadwal dan anggaran.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- SERVICES -->
+  <div id="page-services" class="page">
+
+    <div class="section page-header">
+      <h1>Layanan PT TukangOzi</h1>
+      <p>Kami siap menangani berbagai kebutuhan jasa bangunan Anda.</p>
+    </div>
+
+    <div class="section">
+      <div class="service-list">
+
+        <div class="service-item">
+          <div class="service-icon">🔧</div>
+          <div>
+            <h3>Renovasi Bangunan</h3>
+            <p>Perbaikan dan renovasi rumah tinggal, kantor, ruko, maupun gedung. Meliputi pengecatan, plesteran, pemasangan keramik, penggantian atap, dan pekerjaan finishing lainnya.</p>
+            <div class="tags">
+              <span>Rumah</span><span>Kantor</span><span>Ruko</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">⚡</div>
+          <div>
+            <h3>Instalasi Listrik</h3>
+            <p>Pemasangan instalasi listrik baru, penambahan titik daya, perbaikan korslet, dan pemasangan panel listrik. Dikerjakan oleh teknisi bersertifikat dengan standar keselamatan nasional.</p>
+            <div class="tags">
+              <span>Instalasi Baru</span><span>Perbaikan</span><span>Panel Listrik</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🏗️</div>
+          <div>
+            <h3>Konstruksi Bangunan</h3>
+            <p>Pembangunan dari pondasi hingga finishing untuk rumah tinggal, gudang, dan bangunan komersial. Menggunakan material berkualitas dengan pengawasan di setiap tahap.</p>
+            <div class="tags">
+              <span>Rumah Baru</span><span>Gudang</span><span>Komersial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🚿</div>
+          <div>
+            <h3>Instalasi Pipa &amp; Sanitasi</h3>
+            <p>Pemasangan saluran air bersih dan kotor, instalasi kamar mandi, serta perbaikan kebocoran pipa. Bergaransi tidak bocor.</p>
+            <div class="tags">
+              <span>Plumbing</span><span>Sanitasi</span><span>Anti Bocor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🏠</div>
+          <div>
+            <h3>Desain Interior &amp; Furniture</h3>
+            <p>Perencanaan tata ruang, pembuatan furniture custom, pemasangan partisi, dan dekorasi interior sesuai selera dan anggaran Anda.</p>
+            <div class="tags">
+              <span>Furniture Custom</span><span>Partisi</span><span>Dekorasi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-icon">🌿</div>
+          <div>
+            <h3>Taman &amp; Landscape</h3>
+            <p>Penataan taman, pemasangan rumput, sistem irigasi, dan paving block untuk hunian dan area komersial.</p>
+            <div class="tags">
+              <span>Taman</span><span>Paving</span><span>Irigasi</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section section-gray text-center">
+      <h2>Butuh Estimasi Harga?</h2>
+      <p>Hubungi kami sekarang untuk konsultasi dan estimasi biaya gratis tanpa syarat apapun.</p>
+      <br/>
+      <a href="#" class="btn-main" onclick="showPage('contact')">Hubungi Kami Sekarang</a>
+    </div>
+
+  </div>
+
+  <!-- CONTACT -->
+  <div id="page-contact" class="page">
+
+    <div class="section page-header">
+      <h1>Hubungi Kami</h1>
+      <p>Kami siap membantu. Hubungi kami lewat salah satu cara di bawah ini.</p>
+    </div>
+
+    <div class="section">
+      <div class="two-col">
+
+        <div class="contact-info">
+          <h2>Informasi Kontak</h2>
+
+          <div class="contact-item">
+            <span class="c-label">Email</span>
+            <p>info@tukangozi.co.id</p>
+            <p>proyek@tukangozi.co.id</p>
+          </div>
+
+          <div class="contact-item">
+            <span class="c-label">Telepon / WhatsApp</span>
+            <p>+62 271 456 7890</p>
+            <p>+62 813 9876 5432</p>
+          </div>
+
+          <div class="contact-item">
+            <span class="c-label">Alamat</span>
+            <p>Jl. Ahmad Yani No. 45<br/>Banjarsari, Surakarta<br/>Jawa Tengah 57132</p>
+          </div>
+
+          <div class="contact-item">
+            <span class="c-label">Jam Kerja</span>
+            <p>Senin – Jumat: 08.00 – 17.00 WIB</p>
+            <p>Sabtu: 08.00 – 14.00 WIB</p>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h2>Kirim Pesan</h2>
+          <div class="field">
+            <label for="f-name">Nama *</label>
+            <input type="text" id="f-name" placeholder="Nama lengkap Anda" />
+          </div>
+          <div class="field">
+            <label for="f-email">Email *</label>
+            <input type="email" id="f-email" placeholder="email@anda.com" />
+          </div>
+          <div class="field">
+            <label for="f-phone">No. Telepon</label>
+            <input type="tel" id="f-phone" placeholder="+62 812 xxxx xxxx" />
+          </div>
+          <div class="field">
+            <label for="f-service">Jenis Layanan</label>
+            <select id="f-service">
+              <option value="">-- Pilih layanan --</option>
+              <option>Renovasi Bangunan</option>
+              <option>Instalasi Listrik</option>
+              <option>Konstruksi Bangunan</option>
+              <option>Instalasi Pipa & Sanitasi</option>
+              <option>Desain Interior & Furniture</option>
+              <option>Taman & Landscape</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Pesan *</label>
+            <textarea id="f-message" placeholder="Ceritakan kebutuhan Anda..."></textarea>
+          </div>
+          <button onclick="submitForm()">Kirim Pesan</button>
+          <p class="form-note">* Kami akan membalas dalam 1x24 jam kerja.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>PT TukangOzi</strong>
+        <p>Jasa Renovasi &amp; Bangunan Terpercaya</p>
+      </div>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">Beranda</a></li>
+        <li><a href="#" onclick="showPage('about')">Tentang</a></li>
+        <li><a href="#" onclick="showPage('services')">Layanan</a></li>
+        <li><a href="#" onclick="showPage('contact')">Kontak</a></li>
+      </ul>
+      <p>&copy; 2024 PT TukangOzi. Surakarta, Jawa Tengah.</p>
+    </div>
+  </footer>
+
+  <div id="toast">Pesan berhasil dikirim! Kami akan segera menghubungi Anda.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
